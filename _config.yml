@@ -1,0 +1,11 @@
+title: Online Boutique
+description: Tài liệu dự án Online Boutique
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-feed
+exclude:
+  - vendor
+  - node_modules
+  - security-reports
+  - compose.local.yaml
