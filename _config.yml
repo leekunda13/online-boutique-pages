@@ -1,5 +1,7 @@
 title: Online Boutique
 description: Tài liệu dự án Online Boutique
+url: https://leekunda13.github.io
+baseurl: /online-boutique-pages
 theme: minima
 markdown: kramdown
 plugins:
